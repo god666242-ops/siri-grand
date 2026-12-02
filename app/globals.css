@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1, h2, h3 { font-family: var(--fd), system-ui, sans-serif; font-weight: 700; letter-spacing: -0.02em; }
+  a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid #f2a516; outline-offset: 3px; }
+  hotel-booking-engine { display: inline-block; }
+}
